@@ -429,4 +429,6 @@ header.top .qcat a.cn.cs:hover{background:#9c430b!important}
 .catgrid small{color:#646c74;font-size:.85rem}
 @media(max-width:900px){.catgrid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:480px){.catgrid{gap:10px}.catgrid a{padding:12px;gap:10px}.catgrid .ci{flex-basis:38px;height:38px}}
+#scorpions .wd2-now a{color:#fff!important;text-decoration:underline}
+#scorpions .wd2-links a:nth-of-type(5){background:#5b4a8c}
 /* ===== /b186 ===== */
