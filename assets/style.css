@@ -473,3 +473,7 @@ p{text-wrap:pretty}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 /* /b189 */
 .card .actions .btn-ghost:nth-child(2):last-child{grid-column:1/-1}
+/* b190 new logo */
+body header.top .logo img{height:74px!important;width:auto!important}
+footer .flogo{height:92px!important;width:auto}
+@media(max-width:640px){body header.top .logo img{height:54px!important}}
