@@ -477,3 +477,15 @@ p{text-wrap:pretty}
 body header.top .logo img{height:74px!important;width:auto!important}
 footer .flogo{height:92px!important;width:auto}
 @media(max-width:640px){body header.top .logo img{height:54px!important}}
+/* ===== b191 ===== */
+.hero .hero-facts{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px;color:#fff;font-weight:600;font-size:1rem;text-shadow:0 1px 3px rgba(0,0,0,.55)}
+.hero .hero-facts li{display:flex;align-items:center;gap:7px}
+.hero .hero-facts svg{color:#ffd54f;flex:none}
+.hero .hero-pro{margin:14px 0 0;color:#f1ece2;font-size:.95rem;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.hero .hero-pro a{color:#ffd54f;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.hero h1{max-width:26ch}
+/* Home button: clean pill with house icon */
+body header.top .qlinks a.qhome{clip-path:none!important;background:#1f3b2d url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffd54f' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11.5L12 4l9 7.5'/%3E%3Cpath d='M5.5 10v9.5h13V10'/%3E%3C/svg%3E") no-repeat 11px 50%/17px 17px!important;color:#fff!important;font-size:.98rem!important;font-weight:700!important;padding:8px 14px 8px 34px!important;border-radius:999px!important;line-height:1.2!important;margin-right:6px!important}
+body header.top .qlinks a.qhome:hover{background-color:#2f5a44!important;transform:none!important}
+@media(max-width:640px){body header.top .qlinks a.qhome{font-size:.9rem!important;padding:7px 12px 7px 30px!important;background-position:9px 50%!important;background-size:15px 15px!important}}
+.citygrid .tile-img{background:#e7dfcf}
