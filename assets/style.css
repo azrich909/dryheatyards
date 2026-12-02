@@ -489,3 +489,22 @@ body header.top .qlinks a.qhome{clip-path:none!important;background:#1f3b2d url(
 body header.top .qlinks a.qhome:hover{background-color:#2f5a44!important;transform:none!important}
 @media(max-width:640px){body header.top .qlinks a.qhome{font-size:.9rem!important;padding:7px 12px 7px 30px!important;background-position:9px 50%!important;background-size:15px 15px!important}}
 .citygrid .tile-img{background:#e7dfcf}
+/* b192: photo CTA cards */
+.pcards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:4px 0 16px}
+.pcard{position:relative;display:block;aspect-ratio:4/5;border-radius:14px;overflow:hidden;color:#fff!important;text-decoration:none!important;background:#2a2f2b;box-shadow:0 10px 26px rgba(31,36,33,.16)}
+.pcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.pcard:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(14,18,15,.9) 100%)}
+.pcard:hover img{transform:scale(1.05)}
+.pc-body{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:20px;display:flex;flex-direction:column;gap:3px}
+.pc-body b{font-family:"Bitter",Georgia,serif;font-size:1.5rem;line-height:1.15;color:#fff}
+.pc-body small{font-size:.97rem;color:#efe6d8;font-weight:600}
+.pc-btn{margin-top:12px;align-self:flex-start;background:#ffd54f;color:#1f2a22;font-weight:800;font-size:1rem;padding:10px 18px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.25);transition:background .15s}
+.pcard:hover .pc-btn{background:#ffca28}
+.pcard:focus-visible{outline:3px solid #ffd54f;outline-offset:3px}
+.catgrid.mini a{padding:12px 16px}
+.catgrid.mini .ci{flex-basis:38px;height:38px}
+.catgrid.mini b{font-size:1rem}
+@media(max-width:900px){.pcards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+@media(max-width:640px){.pcard{aspect-ratio:3/4}.pc-body{padding:14px}.pc-body b{font-size:1.2rem}.pc-body small{font-size:.85rem}.pc-btn{align-self:stretch;text-align:center;font-size:.92rem;padding:9px 10px;margin-top:8px}}
+@media(prefers-reduced-motion:reduce){.pcard img{transition:none}.pcard:hover img{transform:none}}
+@media(max-width:640px){.catgrid.mini{grid-template-columns:1fr 1fr!important}.catgrid.mini a{padding:10px 12px;gap:10px}.catgrid.mini .ci{flex-basis:32px;height:32px}.catgrid.mini .ci svg{width:18px;height:18px}.catgrid.mini small{display:none!important}.catgrid.mini b{font-size:.95rem}}
