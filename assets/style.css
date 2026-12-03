@@ -508,3 +508,24 @@ body header.top .qlinks a.qhome:hover{background-color:#2f5a44!important;transfo
 @media(max-width:640px){.pcard{aspect-ratio:3/4}.pc-body{padding:14px}.pc-body b{font-size:1.2rem}.pc-body small{font-size:.85rem}.pc-btn{align-self:stretch;text-align:center;font-size:.92rem;padding:9px 10px;margin-top:8px}}
 @media(prefers-reduced-motion:reduce){.pcard img{transition:none}.pcard:hover img{transform:none}}
 @media(max-width:640px){.catgrid.mini{grid-template-columns:1fr 1fr!important}.catgrid.mini a{padding:10px 12px;gap:10px}.catgrid.mini .ci{flex-basis:32px;height:32px}.catgrid.mini .ci svg{width:18px;height:18px}.catgrid.mini small{display:none!important}.catgrid.mini b{font-size:.95rem}}
+
+/*b193*/
+body header.top .qlinks a.cn.qfeat{background:#f2a33a!important;color:#1f2421!important;font-weight:800!important;padding:7px 13px!important;border-radius:999px!important}
+body header.top .qlinks a.cn.qfeat:hover{background:#e8730c!important;color:#fff!important}
+.nav.mega .mmtop a.mmfeat{background:#f2a33a;color:#1f2421;border:0;font-weight:800}
+.statband{background:#1f4e79;color:#fff;padding:18px 0}
+.statband ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;text-align:center}
+.statband li{display:flex;flex-direction:column;gap:2px}
+.statband b{font-family:Bitter,serif;font-size:1.9rem;line-height:1.1;color:#ffd27f}
+.statband span{font-size:.95rem;color:#e6eef6}
+@media(max-width:700px){.statband ul{grid-template-columns:repeat(2,1fr);gap:14px 8px}.statband b{font-size:1.5rem}.statband span{font-size:.85rem}}
+.gfilter{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.gfilter button{font:600 .92rem/1 inherit;padding:8px 14px;border-radius:999px;border:1px solid #d8cfc2;background:#fff;color:#2c3530;cursor:pointer}
+.gfilter button.on{background:#1f3b2d;color:#fff;border-color:#1f3b2d}
+.yp-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:20px}
+.yp{background:#fff;border:1px solid #e3dacb;border-top:4px solid #2f6b45;border-radius:12px;padding:18px 20px}
+.yp h2{font-size:1.18rem;margin:0 0 8px}
+.yp p{margin:0 0 10px}
+.yp .yp-links a{display:block;padding:3px 0}
+.yp .yp-pro{display:inline-block;margin-top:8px;font-weight:700}
+.yp-warn{border-top-color:#c62828}
