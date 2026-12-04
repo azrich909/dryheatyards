@@ -529,3 +529,9 @@ body header.top .qlinks a.cn.qfeat:hover{background:#e8730c!important;color:#fff
 .yp .yp-links a{display:block;padding:3px 0}
 .yp .yp-pro{display:inline-block;margin-top:8px;font-weight:700}
 .yp-warn{border-top-color:#c62828}
+/* ===== b196: two more header links (Tree Services, Pest Control) ===== */
+@media(min-width:1100px){body header.top .wrap{gap:12px!important}body header.top .qlinks{gap:0!important}body header.top .qlinks a.cn{padding-left:7px!important;padding-right:7px!important;font-size:.92rem!important}body header.top .qlinks a.cn.cs,body header.top .qlinks a.cn.qfeat{padding-left:11px!important;padding-right:11px!important}body header.top .logo img{width:170px;height:auto}}
+@media(min-width:1100px) and (max-width:1439px){body header.top .qlinks a.qhome{display:none!important}}
+@media(min-width:1100px) and (max-width:1279px){body header.top .qlinks a.cn.cs{display:none!important}}
+@media(min-width:1100px) and (max-width:1199px){body header.top .qlinks a.cn{padding-left:5px!important;padding-right:5px!important;font-size:.86rem!important}body header.top .logo img{width:140px}}
+/* ===== /b196 ===== */
