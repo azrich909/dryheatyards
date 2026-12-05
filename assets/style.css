@@ -540,3 +540,4 @@ body header.top .qlinks a.cn.qfeat:hover{background:#e8730c!important;color:#fff
 .flogo{object-fit:contain}
 .vet img{display:block;width:220px;max-width:100%;height:auto;margin:6px 0}
 .vet-hero{margin:12px 0 0}.vet-hero img{display:block;width:300px;max-width:100%;height:auto}
+.pcity{list-style:none;padding:0;margin:0;columns:2;column-gap:28px}.pcity li{padding:8px 0;border-bottom:1px solid #e5e2da;break-inside:avoid}@media(max-width:640px){.pcity{columns:1}}.cityidx{margin-bottom:28px}
