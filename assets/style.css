@@ -535,3 +535,8 @@ body header.top .qlinks a.cn.qfeat:hover{background:#e8730c!important;color:#fff
 @media(min-width:1100px) and (max-width:1279px){body header.top .qlinks a.cn.cs{display:none!important}}
 @media(min-width:1100px) and (max-width:1199px){body header.top .qlinks a.cn{padding-left:5px!important;padding-right:5px!important;font-size:.86rem!important}body header.top .logo img{width:140px}}
 /* ===== /b196 ===== */
+
+.scnote a{text-decoration:underline;text-underline-offset:2px}
+.flogo{object-fit:contain}
+.vet img{display:block;width:220px;max-width:100%;height:auto;margin:6px 0}
+.vet-hero{margin:12px 0 0}.vet-hero img{display:block;width:300px;max-width:100%;height:auto}
