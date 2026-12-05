@@ -538,3 +538,5 @@ body header.top .qlinks a.cn.qfeat:hover{background:#e8730c!important;color:#fff
 
 .scnote a{text-decoration:underline;text-underline-offset:2px}
 .flogo{object-fit:contain}
+.vet img{display:block;width:220px;max-width:100%;height:auto;margin:6px 0}
+.vet-hero{margin:12px 0 0}.vet-hero img{display:block;width:300px;max-width:100%;height:auto}
