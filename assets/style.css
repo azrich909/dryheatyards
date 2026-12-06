@@ -604,3 +604,7 @@ a.btn-primary[href^="tel:"]:hover,a.btn-primary[href^="tel:"]:focus-visible{back
 .list .card .meta .badge.maint,.list .card .meta .badge.nurs,.list .card .meta .badge.rockb{background:none!important;border:0!important;padding:0!important;font-weight:600;font-size:.88rem;border-radius:0!important}
 .list .card .meta .badge.maint{color:#7a5a1c!important}.list .card .meta .badge.nurs{color:#2f6b2a!important}.list .card .meta .badge.rockb{color:#8a4a2e!important}
 .list .card .meta .badge svg{width:15px!important;height:15px!important}
+/* Darker card outline v2 (Rich, Dec 5) */
+.list .card:not(.featured):not(.pro){border:1px solid #9b907b!important}
+.list .card:not(.featured):not(.pro):hover{border-color:#7d735f!important}
+.list .card .avatar.logo,.list .card .avatar.has-logo{border-color:#b9b0a0!important}
