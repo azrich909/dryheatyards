@@ -573,3 +573,5 @@ a.btn-primary[href^="tel:"]:hover,a.btn-primary[href^="tel:"]:focus-visible{back
 .list .card .actions .btn-ghost:hover{border-color:#1f2f25;background:#f7f5f0}
 @media (hover:none) and (pointer:coarse){.list .card .actions .btn-primary{flex:2 1 58%}.list .card .actions .btn-sms{flex:1 1 30%}}
 @media (max-width:720px){.list .card{grid-template-columns:56px minmax(0,1fr);padding:16px;gap:12px 14px}.list .card .avatar{width:56px!important;height:56px!important}.list .card .actions{grid-column:1/-1}}
+.list .card .actions{flex-direction:row!important;align-content:flex-start}
+.list .card .actions .btn{max-width:none;min-width:0}
