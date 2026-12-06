@@ -578,7 +578,7 @@ a.btn-primary[href^="tel:"]:hover,a.btn-primary[href^="tel:"]:focus-visible{back
 .list .card .actions:not(:has(a[target="_blank"])) .btn-ghost:not(.btn-sms){flex-basis:100%}
 .list .card .avatar:not(.has-logo):not(.logo){background:color-mix(in srgb,var(--c,#2f5d3a) 12%,#fff)!important;color:color-mix(in srgb,var(--c,#2f5d3a) 70%,#000)!important;border:1px solid color-mix(in srgb,var(--c,#2f5d3a) 25%,#fff)!important;box-shadow:none!important;text-shadow:none!important}
 /* p204 Text feature highlight */
-.txtok{display:inline-flex;align-items:center;gap:5px;color:#1a7f37;font-weight:600;font-size:.86rem}
+.txtok{display:inline-flex;align-items:center;gap:5px;color:#1d4ed8;background:#eff6ff;font-weight:700;font-size:.86rem;padding:2px 10px;border-radius:999px}
 .txtok svg{flex:none}
 .chip.chip-text{display:inline-flex;align-items:center;gap:6px;border-color:#1a7f37;color:#1a7f37;font-weight:700}
 .chip.chip-text.on{background:#1a7f37;color:#fff}
