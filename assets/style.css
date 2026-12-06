@@ -585,3 +585,6 @@ a.btn-primary[href^="tel:"]:hover,a.btn-primary[href^="tel:"]:focus-visible{back
 .textcta{display:inline-flex!important;align-items:center;gap:12px;background:#1a7f37;color:#fff!important;border-radius:12px;padding:12px 18px;margin:4px 0 18px!important;font-size:1.05rem;line-height:1.35;text-shadow:none!important;box-shadow:0 6px 18px rgba(0,0,0,.25);max-width:640px}
 .textcta b{color:#fff}
 .textcta svg{flex:none;color:#fff}
+.textcta,.hero .textcta,.home-hero .textcta{font-size:1.18rem!important;padding:14px 22px!important;font-weight:400}
+.textcta span,.textcta b{font-size:inherit!important;color:#fff!important}
+@media(max-width:600px){.textcta,.hero .textcta,.home-hero .textcta{font-size:1.02rem!important;padding:12px 14px!important}}
