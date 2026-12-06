@@ -600,3 +600,7 @@ a.btn-primary[href^="tel:"]:hover,a.btn-primary[href^="tel:"]:focus-visible{back
 .list .card:not(.featured):not(.pro){border:1px solid #bfb6a5!important;box-shadow:0 1px 3px rgba(40,30,10,.08)!important}
 .list .card:not(.featured):not(.pro):hover{border-color:#a39883!important;box-shadow:0 6px 18px rgba(40,30,10,.10)!important}
 .list .card .avatar.logo,.list .card .avatar.has-logo{border-color:#cfc7b8!important}
+/* One look: nursery / rock yard / maintenance labels as plain lines like the license line */
+.list .card .meta .badge.maint,.list .card .meta .badge.nurs,.list .card .meta .badge.rockb{background:none!important;border:0!important;padding:0!important;font-weight:600;font-size:.88rem;border-radius:0!important}
+.list .card .meta .badge.maint{color:#7a5a1c!important}.list .card .meta .badge.nurs{color:#2f6b2a!important}.list .card .meta .badge.rockb{color:#8a4a2e!important}
+.list .card .meta .badge svg{width:15px!important;height:15px!important}
