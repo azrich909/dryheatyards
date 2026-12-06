@@ -541,3 +541,7 @@ body header.top .qlinks a.cn.qfeat:hover{background:#e8730c!important;color:#fff
 .vet img{display:block;width:220px;max-width:100%;height:auto;margin:6px 0}
 .vet-hero{margin:12px 0 0}.vet-hero img{display:block;width:300px;max-width:100%;height:auto}
 .pcity{list-style:none;padding:0;margin:0;columns:2;column-gap:28px}.pcity li{padding:8px 0;border-bottom:1px solid #e5e2da;break-inside:avoid}@media(max-width:640px){.pcity{columns:1}}.cityidx{margin-bottom:28px}
+/* p199 Text button: phones only */
+.btn-sms{display:none}
+@media (hover:none) and (pointer:coarse){.btn-sms{display:inline-flex}.callbar{gap:8px}.callbar:not([hidden]){display:flex}.callbar .btn-primary{flex:2}.callbar .btn-sms{flex:1;width:auto;background:#fff;color:#1f3b2d;border-color:#fff}}
+@media (hover:none) and (pointer:coarse) and (min-width:761px){.callbar:not([hidden]){display:none}}
