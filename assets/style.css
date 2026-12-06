@@ -608,3 +608,5 @@ a.btn-primary[href^="tel:"]:hover,a.btn-primary[href^="tel:"]:focus-visible{back
 .list .card:not(.featured):not(.pro){border:1px solid #9b907b!important}
 .list .card:not(.featured):not(.pro):hover{border-color:#7d735f!important}
 .list .card .avatar.logo,.list .card .avatar.has-logo{border-color:#b9b0a0!important}
+@media (hover:none) and (pointer:coarse){.tx-desk{display:none}}
+.txtok[title]{cursor:help}
