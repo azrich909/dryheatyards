@@ -619,3 +619,16 @@ a.btn-primary[href^="tel:"]:hover,a.btn-primary[href^="tel:"]:focus-visible{back
 .txban .tb-2{display:block;font-size:1.05rem!important;line-height:1.35;margin-top:4px;color:#fff!important}
 .txban em{font-style:normal;color:#ffe14d!important}
 @media(max-width:600px){.txban{padding:12px 12px 12px 86px;border-radius:14px}.txban img{width:80px;left:4px}.txban .tb-t{padding-left:10px}.txban .tb-1{font-size:1.04rem!important}.txban .tb-2{font-size:.9rem!important}}
+
+/* Yard problem CTA (homepage), Dec 2026 */
+.ypcta{padding:22px 0 0!important}
+.yp{display:flex;align-items:center;gap:24px;flex-wrap:wrap;background:#fbf4e8;border:1px solid #e3cfae;border-left:6px solid #c0581b;border-radius:16px;padding:20px 24px}
+.yp-t{flex:1 1 420px}
+.yp h2{margin:0 0 10px;font-size:1.45rem;color:#2c2c2a}
+.yp-list{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.yp-list a{background:#fff;border:1px solid #e3cfae;border-radius:999px;padding:5px 12px;font-size:.92rem;font-weight:600;color:#7a3612;text-decoration:none}
+.yp-list a:hover{border-color:#c0581b;background:#fff7ef}
+.yp-sub{margin:0;font-size:.98rem;color:#4a4740}
+.yp-btn{flex:none;background:#c0581b!important;color:#fff!important;border:0!important;font-weight:700;padding:13px 20px!important;font-size:1.02rem}
+.yp-btn:hover{background:#a24812!important}
+@media(max-width:600px){.yp{padding:16px;gap:14px}.yp h2{font-size:1.2rem}.yp-btn{width:100%;text-align:center}}
