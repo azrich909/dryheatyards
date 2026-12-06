@@ -170,3 +170,10 @@ force = false
   to = "https://dryheatyards.com/:splat"
   status = 301
   force = true
+
+[[headers]]
+for = "/embed/*"
+
+  [headers.values]
+  Cache-Control = "public, max-age=86400"
+  Access-Control-Allow-Origin = "*"
