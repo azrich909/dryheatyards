@@ -549,3 +549,27 @@ body header.top .qlinks a.cn.qfeat:hover{background:#e8730c!important;color:#fff
 a.btn-primary[href^="tel:"]{background:#1a7f37!important;border-color:#1a7f37!important;color:#fff!important}
 a.btn-primary[href^="tel:"]:hover,a.btn-primary[href^="tel:"]:focus-visible{background:#146c2e!important;border-color:#146c2e!important}
 .callbar a.btn-primary[href^="tel:"]{border-color:#fff!important}
+/* === Listing card standard v1 (Dec 2026): one look for every listing on both sites === */
+.list .card{background:#fff;border-radius:14px!important;padding:20px 22px;grid-template-columns:72px minmax(0,1fr) 220px;gap:20px;align-items:start}
+.list .card:not(.featured):not(.pro){border:1px solid #e3ded4!important;box-shadow:0 1px 2px rgba(20,20,10,.04)!important}
+.list .card:not(.featured):not(.pro):hover{border-color:#c9c1b1!important;box-shadow:0 6px 18px rgba(20,20,10,.07)!important}
+.list .card .avatar{width:72px!important;height:72px!important;border-radius:14px!important;font-size:1.5rem}
+.list .card .avatar.logo,.list .card .avatar.has-logo{padding:8px!important;background:#fff!important;border:1px solid #e3ded4!important}
+.list .card .avatar img{width:100%;height:100%;object-fit:contain;display:block}
+.list .card h3{font-size:1.2rem;line-height:1.25;margin:0 0 4px}
+.list .card .meta{gap:4px 16px;font-size:.88rem;color:#5b6159;margin:6px 0 8px}
+.list .card .meta .badge:not(.toprated):not(.pro):not(.feat):not(.warn):not(.sample):not(.maint):not(.nurs):not(.rockb){background:none!important;border:0!important;padding:0!important;color:#2f3a32!important;font-weight:600;font-size:.88rem}
+.list .card .meta .badge:not(.toprated):not(.pro):not(.feat):not(.warn):not(.sample):not(.maint):not(.nurs):not(.rockb) svg{color:#1a7f37}
+.list .card .meta .badge.toprated,.list .card .meta .badge.pro{background:#faeeda!important;color:#633806!important;border:1px solid #efd4a4!important;font-size:.76rem;padding:2px 9px!important;border-radius:999px!important}
+.list .card .desc{font-size:.95rem;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.list .card .tags{margin-top:10px}
+.list .card .tag{background:#f3f1ec!important;border:1px solid #e8e4dc!important;color:#4a4f49!important;border-radius:999px!important;font-size:.76rem;padding:3px 10px}
+.list .card .tag.more{background:#fff!important;border-style:dashed!important;color:#6b7068!important}
+.list .card .cardfoot{font-size:.76rem;margin-top:10px}
+.list .card .actions{display:flex!important;flex-wrap:wrap;gap:8px;min-width:0;width:100%}
+.list .card .actions .btn{flex:1 1 calc(50% - 4px);justify-content:center;border-radius:10px;white-space:nowrap}
+.list .card .actions .btn-primary{flex:1 1 100%;padding:12px 14px;font-size:1rem}
+.list .card .actions .btn-ghost{background:#fff;border:1px solid #d8d2c6;color:#1f2f25;font-weight:600;font-size:.9rem;padding:8px 10px}
+.list .card .actions .btn-ghost:hover{border-color:#1f2f25;background:#f7f5f0}
+@media (hover:none) and (pointer:coarse){.list .card .actions .btn-primary{flex:2 1 58%}.list .card .actions .btn-sms{flex:1 1 30%}}
+@media (max-width:720px){.list .card{grid-template-columns:56px minmax(0,1fr);padding:16px;gap:12px 14px}.list .card .avatar{width:56px!important;height:56px!important}.list .card .actions{grid-column:1/-1}}
