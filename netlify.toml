@@ -32,7 +32,7 @@ for = "/*"
   Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
   Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://*.googlesyndication.com https://adservice.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.google.com https://*.gstatic.com https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://analytics.google.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://www.google.com https://google.com https://*.googlesyndication.com https://adservice.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://www.facebook.com https://connect.facebook.net; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://td.doubleclick.net https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://www.google.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://app.kit.com; upgrade-insecure-requests"
   Cross-Origin-Opener-Policy = "same-origin"
-  Strict-Transport-Security = "max-age=31536000"
+  Strict-Transport-Security = "max-age=31536000; includeSubDomains"
 
 [[headers]]
 for = "/assets/img/*"
@@ -170,3 +170,10 @@ force = false
   to = "https://dryheatyards.com/:splat"
   status = 301
   force = true
+
+[[headers]]
+for = "/embed/*"
+
+  [headers.values]
+  Cache-Control = "public, max-age=86400"
+  Access-Control-Allow-Origin = "*"

@@ -541,3 +541,95 @@ body header.top .qlinks a.cn.qfeat:hover{background:#e8730c!important;color:#fff
 .vet img{display:block;width:220px;max-width:100%;height:auto;margin:6px 0}
 .vet-hero{margin:12px 0 0}.vet-hero img{display:block;width:300px;max-width:100%;height:auto}
 .pcity{list-style:none;padding:0;margin:0;columns:2;column-gap:28px}.pcity li{padding:8px 0;border-bottom:1px solid #e5e2da;break-inside:avoid}@media(max-width:640px){.pcity{columns:1}}.cityidx{margin-bottom:28px}
+/* p199 Text button: phones only */
+.btn-sms{display:none}
+@media (hover:none) and (pointer:coarse){.btn-sms{display:inline-flex}.callbar{gap:8px}.callbar:not([hidden]){display:flex}.callbar .btn-primary{flex:2}.callbar .btn-sms{flex:1;width:auto;background:#fff;color:#1f3b2d;border-color:#fff}}
+@media (hover:none) and (pointer:coarse) and (min-width:761px){.callbar:not([hidden]){display:none}}
+/* Green Call buttons (Dec 2026): green = go, matches phone dialers; white text 5:1 contrast */
+a.btn-primary[href^="tel:"]{background:#1a7f37!important;border-color:#1a7f37!important;color:#fff!important}
+a.btn-primary[href^="tel:"]:hover,a.btn-primary[href^="tel:"]:focus-visible{background:#146c2e!important;border-color:#146c2e!important}
+.callbar a.btn-primary[href^="tel:"]{border-color:#fff!important}
+/* === Listing card standard v1 (Dec 2026): one look for every listing on both sites === */
+.list .card{background:#fff;border-radius:14px!important;padding:20px 22px;grid-template-columns:72px minmax(0,1fr) 220px;gap:20px;align-items:start}
+.list .card:not(.featured):not(.pro){border:1px solid #e3ded4!important;box-shadow:0 1px 2px rgba(20,20,10,.04)!important}
+.list .card:not(.featured):not(.pro):hover{border-color:#c9c1b1!important;box-shadow:0 6px 18px rgba(20,20,10,.07)!important}
+.list .card .avatar{width:72px!important;height:72px!important;border-radius:14px!important;font-size:1.5rem}
+.list .card .avatar.logo,.list .card .avatar.has-logo{padding:8px!important;background:#fff!important;border:1px solid #e3ded4!important}
+.list .card .avatar img{width:100%;height:100%;object-fit:contain;display:block}
+.list .card h3{font-size:1.2rem;line-height:1.25;margin:0 0 4px}
+.list .card .meta{gap:4px 16px;font-size:.88rem;color:#5b6159;margin:6px 0 8px}
+.list .card .meta .badge:not(.toprated):not(.pro):not(.feat):not(.warn):not(.sample):not(.maint):not(.nurs):not(.rockb){background:none!important;border:0!important;padding:0!important;color:#2f3a32!important;font-weight:600;font-size:.88rem}
+.list .card .meta .badge:not(.toprated):not(.pro):not(.feat):not(.warn):not(.sample):not(.maint):not(.nurs):not(.rockb) svg{color:#1a7f37}
+.list .card .meta .badge.toprated,.list .card .meta .badge.pro{background:#faeeda!important;color:#633806!important;border:1px solid #efd4a4!important;font-size:.76rem;padding:2px 9px!important;border-radius:999px!important}
+.list .card .desc{font-size:.95rem;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.list .card .tags{margin-top:10px}
+.list .card .tag{background:#f3f1ec!important;border:1px solid #e8e4dc!important;color:#4a4f49!important;border-radius:999px!important;font-size:.76rem;padding:3px 10px}
+.list .card .tag.more{background:#fff!important;border-style:dashed!important;color:#6b7068!important}
+.list .card .cardfoot{font-size:.76rem;margin-top:10px}
+.list .card .actions{display:flex!important;flex-wrap:wrap;gap:8px;min-width:0;width:100%}
+.list .card .actions .btn{flex:1 1 calc(50% - 4px);justify-content:center;border-radius:10px;white-space:nowrap}
+.list .card .actions .btn-primary{flex:1 1 100%;padding:12px 14px;font-size:1rem}
+.list .card .actions .btn-ghost{background:#fff;border:1px solid #d8d2c6;color:#1f2f25;font-weight:600;font-size:.9rem;padding:8px 10px}
+.list .card .actions .btn-ghost:hover{border-color:#1f2f25;background:#f7f5f0}
+@media (hover:none) and (pointer:coarse){.list .card .actions .btn-primary{flex:2 1 58%}.list .card .actions .btn-sms{flex:1 1 30%}}
+@media (max-width:720px){.list .card{grid-template-columns:56px minmax(0,1fr);padding:16px;gap:12px 14px}.list .card .avatar{width:56px!important;height:56px!important}.list .card .actions{grid-column:1/-1}}
+.list .card .actions{flex-direction:row!important;align-content:flex-start}
+.list .card .actions .btn{max-width:none;min-width:0}
+.list .card .actions:not(:has(a[target="_blank"])) .btn-ghost:not(.btn-sms){flex-basis:100%}
+.list .card .avatar:not(.has-logo):not(.logo){background:color-mix(in srgb,var(--c,#2f5d3a) 12%,#fff)!important;color:color-mix(in srgb,var(--c,#2f5d3a) 70%,#000)!important;border:1px solid color-mix(in srgb,var(--c,#2f5d3a) 25%,#fff)!important;box-shadow:none!important;text-shadow:none!important}
+/* p204 Text feature highlight */
+.txtok{display:inline-flex;align-items:center;gap:5px;color:#1d4ed8;background:#eff6ff;font-weight:700;font-size:.86rem;padding:2px 10px;border-radius:999px}
+.txtok svg{flex:none}
+.chip.chip-text{display:inline-flex;align-items:center;gap:6px;border-color:#1a7f37;color:#1a7f37;font-weight:700}
+.chip.chip-text.on{background:#1a7f37;color:#fff}
+.textcta{display:inline-flex!important;align-items:center;gap:12px;background:#1a7f37;color:#fff!important;border-radius:12px;padding:12px 18px;margin:4px 0 18px!important;font-size:1.05rem;line-height:1.35;text-shadow:none!important;box-shadow:0 6px 18px rgba(0,0,0,.25);max-width:640px}
+.textcta b{color:#fff}
+.textcta svg{flex:none;color:#fff}
+.textcta,.hero .textcta,.home-hero .textcta{font-size:1.18rem!important;padding:14px 22px!important;font-weight:400}
+.textcta span,.textcta b{font-size:inherit!important;color:#fff!important}
+@media(max-width:600px){.textcta,.hero .textcta,.home-hero .textcta{font-size:1.02rem!important;padding:12px 14px!important}}
+/* Text button under Call, full width (Dec 2026) */
+.list .card .actions .btn-sms,.list .card .actions .btn-primary{flex:1 1 100%!important}
+.list .card .actions .btn-sms{background:#fff!important;border:2px solid #1a7f37!important;color:#1a7f37!important;font-weight:700;font-size:1rem;padding:10px 14px;gap:8px}
+.list .card .actions .btn-sms:hover{background:#eef7f0!important}
+.list .card .actions .btn-sms::before{content:"";width:18px;height:18px;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27black%27 stroke-width=%272.2%27%3E%3Cpath d=%27M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z%27/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27black%27 stroke-width=%272.2%27%3E%3Cpath d=%27M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z%27/%3E%3C/svg%3E") center/contain no-repeat}
+/* Send a text = amber (Rich, Dec 5) */
+.list .card .actions .btn-sms{background:#f59e0b!important;border-color:#f59e0b!important;color:#3b2203!important}
+.list .card .actions .btn-sms:hover{background:#e08e06!important;border-color:#e08e06!important}
+/* Darker card outline (Rich, Dec 5) */
+.list .card:not(.featured):not(.pro){border:1px solid #bfb6a5!important;box-shadow:0 1px 3px rgba(40,30,10,.08)!important}
+.list .card:not(.featured):not(.pro):hover{border-color:#a39883!important;box-shadow:0 6px 18px rgba(40,30,10,.10)!important}
+.list .card .avatar.logo,.list .card .avatar.has-logo{border-color:#cfc7b8!important}
+/* One look: nursery / rock yard / maintenance labels as plain lines like the license line */
+.list .card .meta .badge.maint,.list .card .meta .badge.nurs,.list .card .meta .badge.rockb{background:none!important;border:0!important;padding:0!important;font-weight:600;font-size:.88rem;border-radius:0!important}
+.list .card .meta .badge.maint{color:#7a5a1c!important}.list .card .meta .badge.nurs{color:#2f6b2a!important}.list .card .meta .badge.rockb{color:#8a4a2e!important}
+.list .card .meta .badge svg{width:15px!important;height:15px!important}
+/* Darker card outline v2 (Rich, Dec 5) */
+.list .card:not(.featured):not(.pro){border:1px solid #9b907b!important}
+.list .card:not(.featured):not(.pro):hover{border-color:#7d735f!important}
+.list .card .avatar.logo,.list .card .avatar.has-logo{border-color:#b9b0a0!important}
+@media (hover:none) and (pointer:coarse){.tx-desk{display:none}}
+.txtok[title]{cursor:help}
+
+/* Texting banner (homepage hero), Dec 2026 */
+.txban{position:relative;display:flex;align-items:center;max-width:780px;margin:8px 0 22px;padding:14px 22px 14px 132px;background:#0d3a1c;border:3px solid #6fbf5a;border-radius:18px;box-shadow:inset 0 0 0 2px #082812,0 8px 22px rgba(0,0,0,.3);color:#fff!important;text-align:left!important;text-shadow:none!important}
+.txban img{position:absolute;left:8px;bottom:-3px;width:120px;height:auto;pointer-events:none}
+.txban .tb-t{border-left:2px solid #6fbf5a;padding-left:16px}
+.txban .tb-1{display:block;font-weight:800;font-size:1.3rem!important;line-height:1.25;color:#fff!important}
+.txban .tb-2{display:block;font-size:1.05rem!important;line-height:1.35;margin-top:4px;color:#fff!important}
+.txban em{font-style:normal;color:#ffe14d!important}
+@media(max-width:600px){.txban{padding:12px 12px 12px 86px;border-radius:14px}.txban img{width:80px;left:4px}.txban .tb-t{padding-left:10px}.txban .tb-1{font-size:1.04rem!important}.txban .tb-2{font-size:.9rem!important}}
+
+/* Yard problem CTA (homepage), Dec 2026 */
+.ypcta{padding:22px 0 0!important}
+.yp{display:flex;align-items:center;gap:24px;flex-wrap:wrap;background:#fbf4e8;border:1px solid #e3cfae;border-left:6px solid #c0581b;border-radius:16px;padding:20px 24px}
+.yp-t{flex:1 1 420px}
+.yp h2{margin:0 0 10px;font-size:1.45rem;color:#2c2c2a}
+.yp-list{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.yp-list a{background:#fff;border:1px solid #e3cfae;border-radius:999px;padding:5px 12px;font-size:.92rem;font-weight:600;color:#7a3612;text-decoration:none}
+.yp-list a:hover{border-color:#c0581b;background:#fff7ef}
+.yp-sub{margin:0;font-size:.98rem;color:#4a4740}
+.yp-btn{flex:none;background:#c0581b!important;color:#fff!important;border:0!important;font-weight:700;padding:13px 20px!important;font-size:1.02rem}
+.yp-btn:hover{background:#a24812!important}
+@media(max-width:600px){.yp{padding:16px;gap:14px}.yp h2{font-size:1.2rem}.yp-btn{width:100%;text-align:center}}
+.yp-list a{text-decoration:none!important}
