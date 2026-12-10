@@ -654,3 +654,6 @@ main h2{letter-spacing:-.01em}
 .citymore{background:#f3ebdd;border-radius:14px;padding:18px 22px;margin:24px 0}
 .citymore h2{font-size:1.25rem;margin:0 0 10px}
 .citymore a{display:inline-block;margin:4px 16px 4px 0;font-weight:700}
+
+.phead.photo a{color:#1f4e79!important;text-decoration:underline}
+.phead.photo a:hover{color:#163a5b!important}
