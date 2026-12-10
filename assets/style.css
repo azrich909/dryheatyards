@@ -657,3 +657,9 @@ main h2{letter-spacing:-.01em}
 
 .phead.photo a{color:#1f4e79!important;text-decoration:underline}
 .phead.photo a:hover{color:#163a5b!important}
+
+/*hsearch r1210*/.hsearch:hover{background:#1f3b2d!important;color:#fff!important}
+@media(max-width:640px){body header.top .hsearch{width:36px!important;height:36px!important;margin:0 2px!important}body header.top .hsearch svg{width:18px;height:18px}}
+@media(min-width:1100px) and (max-width:1599px){body header.top .qlinks a.cn{padding-left:5px!important;padding-right:5px!important;font-size:.88rem!important}body header.top .hsearch{width:36px!important;height:36px!important;margin:0 4px!important}}
+@media(min-width:1100px) and (max-width:1379px){body header.top .fbtop span{display:none}body header.top .fbtop{padding:7px 9px!important}body header.top .qlinks a.cn{padding-left:4px!important;padding-right:4px!important}}
+@media(max-width:374px){body header.top .fbtop span{display:none}body header.top .fbtop{padding:7px 9px!important}}
