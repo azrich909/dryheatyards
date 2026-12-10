@@ -398,7 +398,7 @@ body header.top .qlinks a.qscorp{background:#e8730c!important;color:#fff!importa
 /* single nav bar */
 header.top .wrap{justify-content:space-between!important;gap:14px!important}
 header.top .qcat{display:flex!important;align-items:center;gap:2px!important;flex-wrap:nowrap;margin:0 auto 0 8px!important}
-header.top .qcat a.cn{background:none!important;color:#1d2329!important;font-weight:600!important;font-size:.98rem!important;padding:10px 11px!important;border:0!important;border-radius:6px!important;box-shadow:none!important;clip-path:none!important;text-decoration:none!important;white-space:nowrap;transform:none!important;display:inline-block!important}
+header.top .qcat a.cn{background:none!important;color:#0b0f0d!important;font-weight:700!important;font-size:.98rem!important;padding:10px 11px!important;border:0!important;border-radius:6px!important;box-shadow:none!important;clip-path:none!important;text-decoration:none!important;white-space:nowrap;transform:none!important;display:inline-block!important}
 header.top .qcat a.cn:before{content:none!important}
 header.top .qcat a.cn:hover{background:#ebe6dc!important;color:#1f3b2d!important}
 header.top .qcat a.cn.on{color:#1f3b2d!important;box-shadow:inset 0 -3px 0 #2f6b45!important;border-radius:0!important}
@@ -633,3 +633,35 @@ a.btn-primary[href^="tel:"]:hover,a.btn-primary[href^="tel:"]:focus-visible{back
 .yp-btn:hover{background:#a24812!important}
 @media(max-width:600px){.yp{padding:16px;gap:14px}.yp h2{font-size:1.2rem}.yp-btn{width:100%;text-align:center}}
 .yp-list a{text-decoration:none!important}
+
+/* sitewide refresh dec9 (matches new homepage) */
+:root{--copper:#a8521c}
+.btn-primary,.btn.btn-primary{background:#a8521c!important;border-color:#a8521c!important;color:#fff!important}
+.btn-primary:hover{background:#8f4415!important;border-color:#8f4415!important}
+main h1{letter-spacing:-.02em}
+main h2{letter-spacing:-.01em}
+.phead.photo{background:var(--bg) center 55%/cover!important;padding:72px 0 56px!important}
+.phead.photo .wrap{max-width:760px;margin-left:max(16px,calc((100vw - 1160px)/2 + 20px));background:rgba(255,252,246,.93);border-radius:16px;padding:26px 30px 24px!important;box-shadow:0 24px 60px rgba(10,20,14,.30);color:#1b3324}
+.phead.photo h1{color:#16301f!important}
+.phead.photo p{color:#3c4a40!important}
+.phead.photo .crumbs,.phead.photo .crumbs a{color:#8a4a1c!important}
+@media(max-width:700px){.phead.photo{padding:120px 0 24px!important}.phead.photo .wrap{margin:0 12px;padding:20px 18px!important}}
+.midcta{display:flex;gap:18px;align-items:center;background:#16301f;color:#fff;border-radius:14px;padding:18px 20px;margin:28px 0}
+.midcta img{width:70px;height:auto;border-radius:4px;flex:none;box-shadow:0 6px 16px rgba(0,0,0,.35)}
+.midcta p{margin:0 0 8px;color:#e8efe9}
+.midcta b{color:#fedf00}
+.midcta a{color:#fff;font-weight:700;margin-right:14px}
+.citymore{background:#f3ebdd;border-radius:14px;padding:18px 22px;margin:24px 0}
+.citymore h2{font-size:1.25rem;margin:0 0 10px}
+.citymore a{display:inline-block;margin:4px 16px 4px 0;font-weight:700}
+
+.phead.photo a{color:#1f4e79!important;text-decoration:underline}
+.phead.photo a:hover{color:#163a5b!important}
+
+/*hsearch r1210*/.hsearch:hover{background:#1f3b2d!important;color:#fff!important}
+@media(max-width:640px){body header.top .hsearch{width:36px!important;height:36px!important;margin:0 2px!important}body header.top .hsearch svg{width:18px;height:18px}}
+@media(min-width:1100px) and (max-width:1599px){body header.top .qlinks a.cn{padding-left:5px!important;padding-right:5px!important;font-size:.88rem!important}body header.top .hsearch{width:36px!important;height:36px!important;margin:0 4px!important}}
+@media(min-width:1100px) and (max-width:1379px){body header.top .fbtop span{display:none}body header.top .fbtop{padding:7px 9px!important}body header.top .qlinks a.cn{padding-left:4px!important;padding-right:4px!important}}
+@media(max-width:374px){body header.top .fbtop span{display:none}body header.top .fbtop{padding:7px 9px!important}}
+
+/*r1210b rating text on light header panel*/.phead.photo .rline.prl b{color:#16301f!important}.phead.photo .rline.prl .rc{color:#4a443b!important}
