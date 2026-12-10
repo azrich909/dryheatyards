@@ -52,6 +52,7 @@
   }
   function score(r) { return r[7] * 1000 + r[4] * Math.log(r[5] + 1); }
 
+  var LS = '', LC = '';
   $('t3find').onclick = function () {
     if (!D) return;
     var ci = cityIdx(), k = D.cats.findIndex(function (c) { return c[0] === $('t3svc').value; });
@@ -71,6 +72,8 @@
     $('t3msg').value = 'Hi, I found you on ' + C.brand + '. ' + line + (nm ? ' — ' + nm : '');
     $('t3r').hidden = false; $('t3dk').hidden = true; upd();
     ev('text3_find', { service: D.cats[k][0], city: D.cities[ci], count: picks.length });
+    LS = D.cats[k][0]; LC = D.cities[ci];
+    picks.forEach(function (r, n) { ev('text3_shown', { pro: String(r[2]).slice(0, 95), service: D.cats[k][0], city: D.cities[ci], slot: n + 1 }); });
     $('t3r').scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
@@ -89,10 +92,11 @@
       $('t3dk').hidden = false;
       $('t3dk').innerHTML = '<b>Text this message from your phone to:</b><br>' + picks.map(function (r) { var t = r[3]; return E(r[2]) + ' — <a href="tel:' + t + '">(' + t.slice(0, 3) + ') ' + t.slice(3, 6) + '-' + t.slice(6) + '</a>'; }).join('<br>');
       ev('text3_desktop', { count: picks.length });
+      picks.forEach(function (r) { ev('text3_numbers', { pro: String(r[2]).slice(0, 95), service: LS, city: LC }); });
       return;
     }
     if (i >= picks.length) return;
-    ev('text3_send', { n: i + 1, of: picks.length });
+    ev('text3_send', { n: i + 1, of: picks.length, pro: String(picks[i][2]).slice(0, 95), service: LS, city: LC });
     location.href = 'sms:+1' + picks[i][3] + '?&body=' + body;
     i++; setTimeout(upd, 700);
   };
