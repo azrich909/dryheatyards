@@ -398,7 +398,7 @@ body header.top .qlinks a.qscorp{background:#e8730c!important;color:#fff!importa
 /* single nav bar */
 header.top .wrap{justify-content:space-between!important;gap:14px!important}
 header.top .qcat{display:flex!important;align-items:center;gap:2px!important;flex-wrap:nowrap;margin:0 auto 0 8px!important}
-header.top .qcat a.cn{background:none!important;color:#1d2329!important;font-weight:600!important;font-size:.98rem!important;padding:10px 11px!important;border:0!important;border-radius:6px!important;box-shadow:none!important;clip-path:none!important;text-decoration:none!important;white-space:nowrap;transform:none!important;display:inline-block!important}
+header.top .qcat a.cn{background:none!important;color:#0b0f0d!important;font-weight:700!important;font-size:.98rem!important;padding:10px 11px!important;border:0!important;border-radius:6px!important;box-shadow:none!important;clip-path:none!important;text-decoration:none!important;white-space:nowrap;transform:none!important;display:inline-block!important}
 header.top .qcat a.cn:before{content:none!important}
 header.top .qcat a.cn:hover{background:#ebe6dc!important;color:#1f3b2d!important}
 header.top .qcat a.cn.on{color:#1f3b2d!important;box-shadow:inset 0 -3px 0 #2f6b45!important;border-radius:0!important}
