@@ -42,18 +42,23 @@
   function mount(form, sel) {
     if (!form || form.getAttribute('data-nearme')) return;
     form.setAttribute('data-nearme', '1');
-    var wrap = document.createElement('div');
-    wrap.className = 'nearme';
-    wrap.style.cssText = 'margin:12px 0 0;text-align:left';
-    wrap.innerHTML = '<button type="button" class="nmbtn" style="display:inline-flex;align-items:center;gap:8px;background:#fff;color:#16301f;border:2px solid #16301f;border-radius:999px;padding:9px 16px;font:inherit;font-weight:700;font-size:1rem;cursor:pointer">' +
-      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>' +
-      'Find pros near me</button><div class="nmout" aria-live="polite" style="margin-top:10px"></div>';
-    form.parentNode.insertBefore(wrap, form.nextSibling);
-    var btn = wrap.querySelector('.nmbtn'), out = wrap.querySelector('.nmout');
+    var field = form.querySelector('input[type=search],input[name=q]');
+    var holder = field ? field.closest('label') : null;
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'nmbtn';
+    btn.style.cssText = 'display:inline-flex;align-items:center;gap:5px;background:none;border:0;padding:4px 0 0;margin:0;color:#a8521c;font:inherit;font-size:.9rem;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:2px';
+    btn.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Use my location';
+    if (holder && holder.parentNode) { holder.insertAdjacentElement('beforeend', btn); } else { form.appendChild(btn); }
+    btn.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); });
+    var out = document.createElement('div');
+    out.className = 'nmout'; out.setAttribute('aria-live', 'polite'); out.style.cssText = 'margin-top:10px;text-align:left';
+    form.parentNode.insertBefore(out, form.nextSibling);
+
 
     function say(h) { out.innerHTML = '<div style="background:#fffcf6;border:1px solid #e3dacb;border-radius:10px;padding:12px 14px;color:#16301f">' + h + '</div>'; }
 
     btn.onclick = function () {
+      
       if (!navigator.geolocation) { say('Your browser can\'t share a location. Enter your ZIP code or pick your city instead.'); return; }
       btn.disabled = true; say('Finding your closest cities…');
       navigator.geolocation.getCurrentPosition(function (pos) {
