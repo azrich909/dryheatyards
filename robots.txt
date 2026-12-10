@@ -1,19 +1,38 @@
+# Dry Heat Yards robots.txt
+
 User-agent: *
 Allow: /
 
-# AI search and answer engines are welcome
-User-agent: GPTBot
-Allow: /
+# --- AI search and answer engines (search access) ---
+# OAI-SearchBot decides whether pages can appear in ChatGPT Search.
 User-agent: OAI-SearchBot
 Allow: /
+
+# ChatGPT-User fetches a page when a ChatGPT user asks about it.
 User-agent: ChatGPT-User
 Allow: /
+
 User-agent: PerplexityBot
 Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# --- AI model training (separate from search) ---
+# GPTBot is OpenAI's training crawler. It does not control ChatGPT Search.
+# Change to "Disallow: /" to opt out of training without affecting search.
+User-agent: GPTBot
+Allow: /
+
 User-agent: ClaudeBot
 Allow: /
+
 User-agent: Google-Extended
 Allow: /
+
 User-agent: Applebot-Extended
 Allow: /
 

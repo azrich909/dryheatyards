@@ -3,10 +3,34 @@
 > Dry Heat Yards (dryheatyards.com) is a free Arizona directory of landscaping contractors. Every contractor listed holds an active Arizona Registrar of Contractors (ROC) license, re-checked monthly. Homeowners call pros directly; there are no lead fees. Weed control companies are listed separately and are matched to an active Arizona Department of Agriculture pest control license (category 3, Ornamental & Turf).
 
 Key facts:
-- Coverage: 22 Arizona cities plus Western Arizona, with 600+ licensed landscaping, weed control and pool companies.
+- Coverage: 22 Arizona cities plus Western Arizona (Kingman, Bullhead City, Lake Havasu City).
+- Listings: 460+ ROC-licensed landscaper and pool company profiles, plus licensed weed control, pest control, scorpion control and tree service companies, rock yards and plant nurseries.
+- Each contractor profile shows its ROC license number and class, license date, Google rating, and how it compares with other licensed companies in the same city.
+- Updated: December 2026. Licenses are re-checked monthly.
 - Listings show the ROC license number, Google rating and review count (as of the date shown), and a phone number.
 - Google ratings are from each business's Google profile, not reviews collected by Dry Heat Yards.
 - Free tools: landscape rock calculator (tons of rock needed), weed calendar, monthly yard to-do list.
+
+## Common Arizona yard questions and the best page to answer them
+- Who are licensed landscapers near me in Arizona? https://dryheatyards.com/landscapers/ (pick a city)
+- Does a landscaper need a license in Arizona? https://dryheatyards.com/guides/do-i-need-a-licensed-landscaper-arizona/
+- What does each ROC license class (CR-21, R-21, KA-5, B-5, CR-6) cover? https://dryheatyards.com/how-we-verify/#license-classes
+- How much does desert landscaping cost in Arizona? https://dryheatyards.com/guides/desert-landscaping-cost-arizona/
+- How much does landscaping cost in Phoenix? https://dryheatyards.com/guides/phoenix-landscaping-cost/
+- Desert landscaping and xeriscape ideas: https://dryheatyards.com/guides/desert-yard-styles-arizona/ and https://dryheatyards.com/guides/low-maintenance-desert-landscaping-arizona/
+- How much landscape rock do I need? https://dryheatyards.com/rock-calculator/
+- Which landscape rock should I use in Arizona? https://dryheatyards.com/guides/arizona-landscape-rock-guide/
+- Decomposed granite vs. rock: https://dryheatyards.com/guides/decomposed-granite-vs-rock-arizona/
+- Where can I buy landscape rock? https://dryheatyards.com/rock-yards/
+- How do I stop weeds in my rock yard? https://dryheatyards.com/guides/weeds-in-rock-yards-arizona/
+- When should I put down pre-emergent in Arizona? https://dryheatyards.com/weed-control/pre-emergent/
+- Licensed weed control companies by city: https://dryheatyards.com/weed-control/
+- Scorpions in the yard or house: https://dryheatyards.com/scorpion-control/
+- Common Arizona yard problems (weeds, pests, frost, drip leaks, dying plants): https://dryheatyards.com/yard-problems/
+- What to do in the yard this month in Arizona: https://dryheatyards.com/this-month/
+- Protecting plants from frost: https://dryheatyards.com/guides/frost-protection-arizona-plants/
+- Drip irrigation leaks and repairs: https://dryheatyards.com/guides/drip-irrigation-repair-arizona/
+- Grass removal and turf rebates by city: https://dryheatyards.com/guides/arizona-grass-removal-rebates/
 
 ## Find a licensed landscaper by city
 - [Phoenix landscapers](https://dryheatyards.com/landscapers/phoenix/)
@@ -63,16 +87,17 @@ Key facts:
 ## Arizona homeowner guides (all)
 - [Africanized Bees in Arizona: Safety, Swarms and Bee Removal](https://dryheatyards.com/guides/africanized-bees-arizona/)
 - [Arizona Citrus Tree Care Guide](https://dryheatyards.com/guides/arizona-citrus-tree-care/)
-- [Arizona Grass & Smart Irrigation Rebates by City](https://dryheatyards.com/guides/arizona-grass-removal-rebates/)
+- [Arizona Contractor License Report: Winter 2026](https://dryheatyards.com/guides/arizona-contractor-license-report/)
+- [Arizona Grass Removal & Turf Rebates by City (2026)](https://dryheatyards.com/guides/arizona-grass-removal-rebates/)
 - [Arizona Landscape Rock Guide + Calculator](https://dryheatyards.com/guides/arizona-landscape-rock-guide/)
 - [5 Landscaping Mistakes Arizona Homeowners Make](https://dryheatyards.com/guides/arizona-landscaping-mistakes/)
-- [Artificial Turf Cost in Arizona (2026)](https://dryheatyards.com/guides/artificial-turf-cost-arizona/)
+- [Artificial Turf Cost in Arizona: $8–$16/sq ft (2026)](https://dryheatyards.com/guides/artificial-turf-cost-arizona/)
 - [Artificial Turf vs. Real Grass in Arizona](https://dryheatyards.com/guides/artificial-turf-vs-real-grass-arizona/)
 - [Backyard Desert Landscaping Ideas for Arizona](https://dryheatyards.com/guides/backyard-desert-landscaping-ideas-arizona/)
-- [Best Trees for Arizona Yards: 7 Shade Trees](https://dryheatyards.com/guides/best-trees-for-arizona-yards/)
-- [Decomposed Granite vs. Rock in Arizona](https://dryheatyards.com/guides/decomposed-granite-vs-rock-arizona/)
+- [Best Trees for Arizona Desert Landscaping: 7 Shade Trees](https://dryheatyards.com/guides/best-trees-for-arizona-yards/)
+- [Decomposed Granite (Deco Granite) vs. Rock in Arizona](https://dryheatyards.com/guides/decomposed-granite-vs-rock-arizona/)
 - [Decorative Rock vs. Artificial Turf in Arizona](https://dryheatyards.com/guides/decorative-rock-vs-artificial-turf/)
-- [Desert Landscaping Cost in Arizona (2026)](https://dryheatyards.com/guides/desert-landscaping-cost-arizona/)
+- [Desert Landscaping Cost in Arizona: $5–$20/sq ft (2026)](https://dryheatyards.com/guides/desert-landscaping-cost-arizona/)
 - [Desert Plant Spacing Chart for Arizona Yards](https://dryheatyards.com/guides/desert-plant-spacing-arizona/)
 - [Desert Plants & Grass for Arizona Yards (with Photos)](https://dryheatyards.com/guides/desert-plants-and-grass/)
 - [Desert Landscaping Ideas: 5 Arizona Yard Styles Compared](https://dryheatyards.com/guides/desert-yard-styles-arizona/)
@@ -80,23 +105,25 @@ Key facts:
 - [Drip Irrigation Repair in Arizona: Find and Fix Leaks](https://dryheatyards.com/guides/drip-irrigation-repair-arizona/)
 - [Drip Irrigation vs. Sprinklers in Arizona](https://dryheatyards.com/guides/drip-vs-sprinklers-arizona/)
 - [8 Front Yard Desert Landscaping Ideas for Phoenix & Arizona Homes](https://dryheatyards.com/guides/front-yard-desert-landscaping-ideas-arizona/)
-- [How to Protect Plants From Frost in Arizona](https://dryheatyards.com/guides/frost-protection-arizona-plants/)
+- [Frost Tonight in Arizona? What to Cover and How](https://dryheatyards.com/guides/frost-protection-arizona-plants/)
 - [Gophers in Arizona: How to Spot and Get Rid of Pocket Gophers](https://dryheatyards.com/guides/gophers-arizona/)
 - [How to Hire a Pool Company in Arizona](https://dryheatyards.com/guides/hiring-a-pool-company-arizona/)
 - [HOA Violation for a Faded Gate? Replace the Wood Slats (Arizona)](https://dryheatyards.com/guides/hoa-gate-slats-arizona/)
 - [How to Water Desert Trees, Shrubs & Cacti in Arizona](https://dryheatyards.com/guides/how-to-water-desert-plants/)
 - [Inexpensive Desert Landscaping Ideas for Arizona](https://dryheatyards.com/guides/inexpensive-desert-landscaping-ideas-arizona/)
+- [Get Your Arizona Yard Ready to Sell: Listing Checklist](https://dryheatyards.com/guides/listing-ready-yard-arizona/)
 - [Low-Maintenance Desert Landscaping in Arizona](https://dryheatyards.com/guides/low-maintenance-desert-landscaping-arizona/)
 - [Arizona Monsoon Storm Cleanup Guide](https://dryheatyards.com/guides/monsoon-storm-cleanup-arizona/)
 - [New Home in Arizona? Your Backyard Landscaping Guide](https://dryheatyards.com/guides/new-home-backyard-guide-arizona/)
 - [Pack Rats in Arizona: Signs, Nests and How to Get Rid of Them](https://dryheatyards.com/guides/pack-rats-arizona/)
 - [Palm Tree Trimming in Arizona: Timing & Cost](https://dryheatyards.com/guides/palm-tree-trimming-arizona/)
 - [Patio Furniture for Arizona Sun: What Lasts](https://dryheatyards.com/guides/patio-furniture-arizona-sun/)
-- [Paver Patio Cost in Arizona (2026)](https://dryheatyards.com/guides/paver-patio-cost-arizona/)
+- [Paver Patio Cost in Arizona: $8–$26/sq ft (2026)](https://dryheatyards.com/guides/paver-patio-cost-arizona/)
 - [Pavers vs. Concrete Patio in Arizona](https://dryheatyards.com/guides/pavers-vs-concrete-patio-arizona/)
 - [Pebble vs. Plaster Pool Finish](https://dryheatyards.com/guides/pebble-vs-plaster-pool-finish/)
-- [How Much Does Landscaping Cost in Phoenix? (2026)](https://dryheatyards.com/guides/phoenix-landscaping-cost/)
-- [Pool Resurfacing & Remodel Cost in Phoenix, Arizona (2026)](https://dryheatyards.com/guides/pool-resurfacing-cost-arizona/)
+- [Phoenix Landscaping Cost (2026): $4–$12 per sq ft](https://dryheatyards.com/guides/phoenix-landscaping-cost/)
+- [Pool Resurfacing Cost in Phoenix: $3,700–$9,300 (2026)](https://dryheatyards.com/guides/pool-resurfacing-cost-arizona/)
+- [Leaving Arizona for the Summer? A Snowbird Yard Checklist](https://dryheatyards.com/guides/snowbird-yard-checklist-arizona/)
 - [Termites in Arizona: Signs, Inspections and Treatment](https://dryheatyards.com/guides/termites-arizona/)
 - [How to Stop Weeds in Your Rock Yard (Arizona Guide)](https://dryheatyards.com/guides/weeds-in-rock-yards-arizona/)
 - [Xeriscape vs. Grass Lawn in Arizona](https://dryheatyards.com/guides/xeriscape-vs-grass-lawn-arizona/)
