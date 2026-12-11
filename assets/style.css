@@ -665,3 +665,7 @@ main h2{letter-spacing:-.01em}
 @media(max-width:374px){body header.top .fbtop span{display:none}body header.top .fbtop{padding:7px 9px!important}}
 
 /*r1210b rating text on light header panel*/.phead.photo .rline.prl b{color:#16301f!important}.phead.photo .rline.prl .rc{color:#4a443b!important}
+
+/* QA Dec 10: keep grid columns from growing past the screen; underline links inside text (WCAG link-in-text-block) */
+.wrap.two>*{min-width:0}
+#main p a:not([class]),#main li a:not([class]){text-decoration:underline;text-underline-offset:2px}
