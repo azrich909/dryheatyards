@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="64" viewBox="0 0 240 64" role="img" aria-label="Verified Pro, license checked December 2026, on DryHeatYards.com">
+<rect x="1" y="1" width="238" height="62" rx="12" fill="#1f4e79" stroke="#d9a441" stroke-width="2"/>
+<g transform="translate(14 13)"><path d="M18 0l16 6.5v11C34 27.6 27.3 34.6 18 37 8.7 34.6 2 27.6 2 17.5v-11z" fill="#d9a441"/>
+<path d="M10.5 18.5l5 5 10-10" fill="none" stroke="#1f4e79" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="60" y="25" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#fff" letter-spacing=".7">VERIFIED PRO</text>
+<text x="60" y="41" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#f3d08b">LICENSE CHECKED DEC 2026</text>
+<text x="60" y="55" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#dfe8f1">DryHeatYards.com</text>
+</svg>
