@@ -669,3 +669,4 @@ main h2{letter-spacing:-.01em}
 /* QA Dec 10: keep grid columns from growing past the screen; underline links inside text (WCAG link-in-text-block) */
 .wrap.two>*{min-width:0}
 #main p a:not([class]),#main li a:not([class]){text-decoration:underline;text-underline-offset:2px}
+.card .snap{margin:4px 0 0;font-size:.9rem;line-height:1.4;color:var(--ink)}.card .snap b{font-weight:700}

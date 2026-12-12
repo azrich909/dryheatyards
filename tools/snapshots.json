@@ -1,0 +1,13 @@
+{
+  "_readme": "Optional pre-call snapshot lines for listing cards (Handles / Covers). Key = company page slug (the part after /company/). Only add an entry after reading it on the business's own website or in its own reply, and only after Rich approves it (set 'approved' to the date). Never guess services, neighborhoods, ZIP codes or job minimums. Use tools/format-snapshot.mjs to pull candidates from pasted text, then run: python3 tools/apply_snapshots.py",
+  "_example": {
+    "some-company-peoria": {
+      "name": "Some Company",
+      "handles": ["pre-emergent rock spray", "post-emergent weed control"],
+      "covers": ["North Peoria", "85383", "Surprise"],
+      "source": "https://example.com/services (copied Dec 2026) or 'Owner email reply, Dec 14 2026'",
+      "approved": "2026-12-14"
+    }
+  },
+  "listings": {}
+}
