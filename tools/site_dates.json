@@ -1,0 +1,8 @@
+{
+  "_note": "Single source for the site's verification dates. Change a value ONLY after that check has actually been done, then run: python3 tools/stamp_dates.py",
+  "license_check": "Dec 10, 2026",
+  "license_check_month": "December 2026",
+  "roc_list_date": "Dec 9, 2026",
+  "ratings_as_of": "November 2026",
+  "_ratings_note": "Google ratings were NOT refreshed in the Dec 10 check; leave ratings_as_of alone until they are."
+}
