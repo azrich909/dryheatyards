@@ -720,3 +720,14 @@ html{overflow-x:clip}
 @media (max-width:400px){body header.top .qcat{max-width:100%!important;min-width:0!important;overflow-x:auto!important}body header.top .wrap{min-width:0!important;max-width:100vw!important}}
 /* Contractor check box: the two-column grid kept a 377px minimum on small phones */
 @media (max-width:860px){.hp9-lic .in{grid-template-columns:minmax(0,1fr)!important}.hp9-lic .in>*{min-width:0}}
+/* Footer on phones (Dec 13, 2026): the 24-link Company list ran ~850px down half the screen. Logo row on top,
+   short lists side by side, the long list full width in two even columns. Grid columns, so nothing can push the page sideways. */
+@media (max-width:600px){
+  footer .cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:18px 16px!important}
+  footer .cols>div:first-child{grid-column:1/-1}
+  footer .cols>div:last-child{grid-column:1/-1}
+  footer .cols>div:last-child ul{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:16px}
+  footer .cols ul li a{overflow-wrap:anywhere}
+}
+@media (max-width:600px){footer .cols ul li{margin:0!important;padding:2px 0!important;line-height:1.35}footer .cols ul li a{font-size:.92rem}}
+@media (max-width:340px){header .menu-btn{font-size:0!important;gap:0!important}header .menu-btn svg{width:22px;height:22px}}
