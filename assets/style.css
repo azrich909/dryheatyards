@@ -687,3 +687,18 @@ a.btn-primary[href^="tel:"]::before{content:"";flex:0 0 18px;width:18px;height:1
 a.btn-primary[href^="tel:"]:hover{background:#11652f!important;border-color:#11652f!important}
 a.btn-primary[href^="tel:"]:focus-visible{background:#11652f!important;border-color:#11652f!important;outline:3px solid #11652f;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){a.btn-primary[href^="tel:"]{transition:none}}
+
+/* Browse by topic (classes bt-*, kept apart from the Top pros .tp cards) (Dec 13, 2026): the menu's six groups, surfaced near the top of the homepage */
+.topics{padding:8px 0 30px}.topics h2{margin:0 0 4px}.topics .bt-sub{margin:0 0 16px;color:var(--muted)}
+.bt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.bt{background:#fff;border:1px solid var(--line);border-top:5px solid var(--tc);border-radius:12px;padding:14px 16px}
+.bt h3{margin:0 0 8px;font-size:1.05rem}.bt h3 a{color:#1f2421;text-decoration:none}.bt h3 a:hover{color:var(--tc)}
+.bt ul{list-style:none;margin:0;padding:0}.bt li{margin:0;padding:5px 0;border-top:1px solid #f0ebe1}.bt li:first-child{border-top:0}
+.bt li a{text-decoration:none;color:#2b322d}.bt li a:hover{color:var(--tc);text-decoration:underline}
+.bt .bt-all{display:inline-block;margin-top:8px;font-weight:700;font-size:.92rem;color:var(--tc);text-decoration:none}
+@media (max-width:900px){.bt-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.bt-grid{grid-template-columns:1fr 1fr;gap:10px}.bt{padding:10px 12px}.bt h3{font-size:.98rem;margin-bottom:4px}.bt li{font-size:.9rem;padding:4px 0}.bt li:nth-child(n+3){display:none}.bt .bt-all{font-size:.85rem}}
+/* Desktop header fit (Dec 13, 2026): between 1101 and 1500 px wide the top row was a few pixels too wide, so the logo
+   and the All topics button spilled past the screen. Smaller logo and tighter link spacing in that range only. */
+@media (min-width:1101px) and (max-width:1500px){body header.top .logo img{width:140px!important;height:auto!important}body header.top .qlinks a.cn{padding-left:4px!important;padding-right:4px!important;font-size:.86rem!important}body header.top .wrap{gap:8px!important}}
+@media (min-width:1101px) and (max-width:1240px){body header.top .menu-btn span{display:none!important}body header.top .qlinks a.cn.qfeat{padding-left:8px!important;padding-right:8px!important}}
