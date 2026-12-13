@@ -13,7 +13,7 @@ import glob, html, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAX_ITEMS, MAX_CHARS = 4, 120
 SNAP_RE = re.compile(r'<!--snap-->.*?<!--/snap-->', re.S)
-CARD_RE = re.compile(r'<article class="card[^"]*">.*?</article>', re.S)
+CARD_RE = re.compile(r'<article class="card[^"]*"[^>]*>.*?</article>', re.S)
 
 
 def clean(items):

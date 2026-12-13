@@ -1,0 +1,28 @@
+{
+  "_readme": "Arizona Corporation Commission (Arizona Business Center) formation dates, looked up by the legal name on the company's ROC license record. Only exact, active matches are listed. Run: python3 tools/apply_formation.py",
+  "checked": "Dec 12, 2026",
+  "listings": {
+    "turf-time-az-gilbert": {"legal": "TURF TIME AZ, LLC", "formed": "2021-02-17"},
+    "apex-turf-chandler": {"legal": "Apex Turf LLC", "formed": "2020-06-18"},
+    "artificial-grass-solution-phoenix": {"legal": "Artificial Grass Solution LLC", "formed": "2019-11-12"},
+    "hs-irrigation-and-landscape-lighting-peoria": {"legal": "HS Irrigation and Landscape Lighting LLC", "formed": "2023-10-02"},
+    "jesus-sprinkler-surprise": {"legal": "JESUS' SPRINKLER, LLC", "formed": "2020-11-20"},
+    "rincon-vista-landscaping-tucson": {"legal": "RINCON VISTA LANDSCAPING, LLC", "formed": "2017-02-13"},
+    "crafted-outdoor-living-mesa": {"legal": "DESERT POOL & LANDSCAPE, INC.", "formed": "2006-05-31"},
+    "az-modern-landscapes-prescott": {"legal": "Arizona Modern Landscapes LLC", "formed": "2020-07-28"},
+    "legacy-landscaping-and-design-tucson": {"legal": "LEGACY LANDSCAPING & DESIGN LLC", "formed": "2022-08-05"},
+    "a-a-platinum-turf-landscaping-yuma": {"legal": "A&A Platinum Turf Landscaping LLC", "formed": "2023-08-15"},
+    "jose-knows-trees-chandler": {"legal": "J&M PROFESSIONAL SERVICES LLC", "formed": "2011-08-19"},
+    "az-edge-landscaping-chandler": {"legal": "Az Edge Landscaping LLC", "formed": "2023-08-09"},
+    "jgs-landscaping-san-tan-valley": {"legal": "JG'S LANDSCAPING LLC", "formed": "2022-01-26"},
+    "easy-landscape-solutions-mesa": {"legal": "AMacica Sells LLC", "formed": "2022-04-21"},
+    "desert-rain-landscaping-services-tucson": {"legal": "DESERT RAIN LANDSCAPING & SERVICES, INC.", "formed": "2022-07-25"},
+    "turfd-peoria": {"legal": "TURFD, LLC", "formed": "2024-09-25"},
+    "the-desert-root-mesa": {"legal": "THE DESERT ROOT LLC", "formed": "2017-12-28"},
+    "copper-state-home-and-outdoor-co-gilbert": {"legal": "copper state home and outdoor llc", "formed": "2025-10-01"},
+    "bermuda-landscape-az-phoenix": {"legal": "BERMUDA LANDSCAPE LLC (formerly Frontline Premier Landscape, LLC)", "formed": "2019-01-01"},
+    "rising-tide-luxury-outdoors-scottsdale": {"legal": "RUSSELL HARDSCAPES LLC", "formed": "2022-02-18"},
+    "basin-outdoor-services-prescott": {"legal": "Basin Outdoor Services LLC", "formed": "2024-01-04"},
+    "better-life-landscape-and-design-mesa": {"legal": "Better Life Landscape & Design LLC", "formed": "2021-07-12"}
+  }
+}
