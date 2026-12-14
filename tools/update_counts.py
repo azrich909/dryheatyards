@@ -19,6 +19,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 
 SKIP_TOP = {'tools', 'node_modules', '.git'}
+# Every way a ROC number is labelled on the site, e.g. "ROC Licensed since 2025 · #356613",
+# "ROC license #313230", "ROC contractor license #313230", "ROC license (CR-21) #313230".
+ROC_RE = re.compile(r'ROC (?:Licensed since \d{4} · |Licensed · |[Ll]icense |contractor license )?(?:\([^)]*\) ?)?#\s?(\d{5,7})')
 
 
 def norm(name):
@@ -40,7 +43,7 @@ def count():
             m = re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S)
             if m and 'href="tel:' in s:
                 names.add(norm(m.group(1)))
-            roc.update(re.findall(r'ROC (?:license |Licensed · )?#\s?(\d{5,7})', s))
+            roc.update(ROC_RE.findall(s))
             continue
         for card in re.findall(r'<article\b.*?</article>', s, re.S):
             if 'href="tel:' not in card:
@@ -48,7 +51,7 @@ def count():
             m = re.search(r'<h3[^>]*>(.*?)</h3>', card, re.S)
             if m:
                 names.add(norm(m.group(1)))
-            r = re.findall(r'ROC (?:license |Licensed · )?#\s?(\d{5,7})', card)
+            r = ROC_RE.findall(card)
             roc.update(r)
             ag.update(re.findall(r'AZ Ag Licensed · #\s?(\d{3,7})', card))
             if f.startswith('landscapers/'):
