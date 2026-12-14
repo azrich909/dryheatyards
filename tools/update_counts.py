@@ -63,7 +63,14 @@ def count():
                 cities=len(cities), landscapers=len(land_roc))
 
 
+def city_count(slug):
+    t = open(os.path.join('landscapers', slug, 'index.html'), encoding='utf-8').read()
+    return len([c for c in re.findall(r'<article\b.*?</article>', t, re.S) if 'href="tel:' in c])
+
+
 def apply(c, s):
+    # Homepage city photo tiles: <!--lc:slug-->N<!--/lc--> = listing cards on /landscapers/<slug>/
+    s = re.sub(r'<!--lc:([a-z-]+)-->\d+<!--/lc-->', lambda m: f'<!--lc:{m.group(1)}-->{city_count(m.group(1))}<!--/lc-->', s)
     s = re.sub(r'<li><b>[\d,]+</b> local businesses</li>', f'<li><b>{c["businesses"]}</b> local businesses</li>', s)
     s = re.sub(r'<li><b>[\d,]+</b> licenses checked monthly</li>', f'<li><b>{c["licenses"]}</b> licenses checked monthly</li>', s)
     s = re.sub(r'<li><b>\d+</b> cities plus Western Arizona</li>', f'<li><b>{c["cities"]}</b> cities plus Western Arizona</li>', s)
