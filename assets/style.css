@@ -731,3 +731,20 @@ html{overflow-x:clip}
 }
 @media (max-width:600px){footer .cols ul li{margin:0!important;padding:2px 0!important;line-height:1.35}footer .cols ul li a{font-size:.92rem}}
 @media (max-width:340px){header .menu-btn{font-size:0!important;gap:0!important}header .menu-btn svg{width:22px;height:22px}}
+
+/*dec14 layout*/
+.meta .badge.toprated,.badge.toprated{font-size:.9rem!important;padding:5px 12px!important;font-weight:800;box-shadow:0 1px 0 rgba(90,58,18,.18)}
+.meta .badge{font-size:.84rem!important;padding:4px 10px!important}
+.meta .badge svg{width:15px;height:15px}
+.chip.chip-top{border-color:#e6c48c;background:#fdf3e2;color:#5a3a12}
+.chip.chip-top.on,.chip.chip-top:hover{background:#f3c98b;border-color:#e2ad5c;color:#3e2808}
+@media (max-width:640px){
+.phead.photo{padding:64px 0 14px!important;background-position:center 40%!important}
+.phead.photo .wrap{padding:14px 14px 12px!important}
+.phead.photo h1{font-size:1.4rem!important;line-height:1.2;margin-bottom:4px}
+.phead.photo p{font-size:.92rem!important;line-height:1.45}
+.phead.photo .cityfacts{display:none}
+.phead.photo .cstats{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.phead.photo .cstats span{padding:5px 8px;font-size:.78rem;text-align:center}
+.phead.photo .cstats b{font-size:.9rem}
+}
