@@ -748,3 +748,10 @@ html{overflow-x:clip}
 .phead.photo .cstats span{padding:5px 8px;font-size:.78rem;text-align:center}
 .phead.photo .cstats b{font-size:.9rem}
 }
+
+/* Dec 15 2026: show listings sooner on city pages (research: the first result should be visible without much scrolling) */
+@media(min-width:701px){.phead.photo{padding:34px 0 30px!important}}
+@media(max-width:700px){.phead.photo{padding:40px 0 16px!important}.filters{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -16px 14px;padding:2px 16px 6px;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}.filters>*{flex:0 0 auto}.howpick{padding:8px 12px;gap:4px 12px;font-size:.82rem;margin-bottom:12px}.ftopen{padding:8px 12px;font-size:.86rem;margin-bottom:12px}.ratingnote{font-size:.8rem}}
+@media(min-width:1100px){.phead.photo .wrap{max-width:1040px!important}}
+.phead.photo+section.block,.phead.photo+.block{padding-top:18px!important}
+@media(max-width:700px){.phead.photo .cstats{display:flex!important;flex-wrap:wrap;gap:6px!important}.phead.photo .cstats>*{padding:5px 9px!important;font-size:.8rem!important;min-height:0!important}}
