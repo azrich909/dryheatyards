@@ -48,7 +48,14 @@ MAIN_A = FRAME.index('<main')
 MAIN_B = FRAME.index('</main>') + len('</main>')
 
 
+def fit_desc(d, n=160):
+    if len(d) <= n: return d
+    cut = max(d.rfind('. ', 0, n), d.rfind(', ', 0, n))
+    return d[:cut].rstrip(',') + '.'
+
 def page(path, title, desc, main, alt_en=None, ld=None):
+    if len(title) > 65: title = title.replace(' | Dry Heat Yards', '')
+    desc = fit_desc(desc)
     head = FRAME[:HEAD_END]
     head = re.sub(r'<html[^>]*>', '<html lang="es">', head, count=1)
     head = re.sub(r'<title>.*?</title>', f'<title>{html.escape(title)}</title>', head, count=1, flags=re.S)
