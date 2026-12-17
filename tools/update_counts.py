@@ -125,6 +125,8 @@ if __name__ == '__main__':
         print('homepage is', 'UP TO DATE' if new == home else 'STALE')
         sys.exit(0 if new == home else 1)
     list_page()
+    gp='guides/index.html'; gt=open(gp,encoding='utf-8').read(); gc=len(glob.glob('guides/*/index.html')); gt2=re.sub(r'<!--gc-->\d+<!--/gc-->', f'<!--gc-->{gc}<!--/gc-->', gt)
+    if gt2!=gt: open(gp,'w',encoding='utf-8').write(gt2)
     if new != home:
         open('index.html', 'w', encoding='utf-8').write(new)
         print('index.html updated')
