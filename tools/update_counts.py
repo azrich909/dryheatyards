@@ -64,12 +64,43 @@ def count():
 
 
 def city_count(slug):
+    """Licensed companies on /landscapers/<slug>/: the page's own 'N licensed landscaping companies' figure."""
     t = open(os.path.join('landscapers', slug, 'index.html'), encoding='utf-8').read()
+    m = re.search(r'(\d+) licensed landscaping companies side by side', t)
+    if m:
+        return int(m.group(1))
     return len([c for c in re.findall(r'<article\b.*?</article>', t, re.S) if 'href="tel:' in c])
+
+
+def city_rocs(slug):
+    t = open(os.path.join('landscapers', slug, 'index.html'), encoding='utf-8').read()
+    return set(ROC_RE.findall(t))
+
+
+def group_headers(s):
+    # Homepage region headers: unique ROC licenses across the region's city pages (no double counting).
+    def fix(m):
+        grid = m.group(2)
+        slugs = re.findall(r'href="landscapers/([a-z-]+)/"', grid)
+        u = set()
+        for sl in slugs:
+            u |= city_rocs(sl)
+        return f'{m.group(1)}<span>{len(u)} licensed landscapers</span></h3>{grid}'
+    return re.sub(r'(<h3 class="azr-h">[^<]*)<span>\d+ licensed landscapers</span></h3>(<div class="azt-grid">.*?</div>)', fix, s, flags=re.S)
+
+
+def list_page():
+    p = os.path.join('landscapers', 'index.html')
+    t = open(p, encoding='utf-8').read()
+    t2 = re.sub(r'(href="\.\./landscapers/([a-z-]+)/"><b>[^<]*</b></a> · )\d+ (?:verified pros|licensed)',
+                lambda m: f'{m.group(1)}{city_count(m.group(2))} licensed', t)
+    if t2 != t:
+        open(p, 'w', encoding='utf-8').write(t2)
 
 
 def apply(c, s):
     # Homepage city photo tiles: <!--lc:slug-->N<!--/lc--> = listing cards on /landscapers/<slug>/
+    s = group_headers(s)
     s = re.sub(r'<!--lc:([a-z-]+)-->\d+<!--/lc-->', lambda m: f'<!--lc:{m.group(1)}-->{city_count(m.group(1))}<!--/lc-->', s)
     s = re.sub(r'<li><b>[\d,]+</b> local businesses</li>', f'<li><b>{c["businesses"]}</b> local businesses</li>', s)
     s = re.sub(r'<li><b>[\d,]+</b> licenses checked monthly</li>', f'<li><b>{c["licenses"]}</b> licenses checked monthly</li>', s)
@@ -91,6 +122,7 @@ if __name__ == '__main__':
     if '--check' in sys.argv:
         print('homepage is', 'UP TO DATE' if new == home else 'STALE')
         sys.exit(0 if new == home else 1)
+    list_page()
     if new != home:
         open('index.html', 'w', encoding='utf-8').write(new)
         print('index.html updated')
