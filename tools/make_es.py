@@ -113,7 +113,8 @@ def card_img(g):
     p = f'/assets/img/gcover/{g["img"]}.webp'
     if not os.path.exists(p.lstrip('/')):
         p = '/assets/img/scorpion-hero-400.webp' if g['img'] == 'scorpion' else '/assets/img/og-dryheatyards.jpg'
-    return p
+    import hashlib
+    return p + '?v=' + hashlib.md5(open(p.lstrip('/'), 'rb').read()).hexdigest()[:8]
 
 
 # ---- guides ----
