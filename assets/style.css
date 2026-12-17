@@ -755,3 +755,26 @@ html{overflow-x:clip}
 @media(min-width:1100px){.phead.photo .wrap{max-width:1040px!important}}
 .phead.photo+section.block,.phead.photo+.block{padding-top:18px!important}
 @media(max-width:700px){.phead.photo .cstats{display:flex!important;flex-wrap:wrap;gap:6px!important}.phead.photo .cstats>*{padding:5px 9px!important;font-size:.8rem!important;min-height:0!important}}
+/* ===== design v2 (Dec 16, 2026): cleaner header, calmer hero, consistent cards ===== */
+body header.top{background:#fffdf9!important;backdrop-filter:none!important;border-bottom:1px solid #e6ddcd!important;box-shadow:0 1px 0 rgba(31,59,45,.04),0 4px 14px rgba(31,59,45,.05)}
+body header.top .fbtop,body header.top .qlinks a.qhome{display:none!important}
+body header.top .qlinks a.cn{color:#1f3b2d!important;font-weight:600!important;letter-spacing:.005em;border-radius:8px!important;position:relative}
+body header.top .qlinks a.cn:not(.qfeat):hover{color:#c0581b!important;background:#f6efe3!important}
+body header.top .qlinks a.cn[aria-current],body header.top .qlinks a.cn.on{color:#c0581b!important}
+body header.top .qlinks a.cn.qfeat{background:#c0581b!important;color:#fff!important;font-weight:700!important;margin-left:8px!important;box-shadow:0 2px 6px rgba(192,88,27,.25)}
+body header.top .qlinks a.cn.qfeat:hover{background:#a24813!important;color:#fff!important}
+body header.top .hsearch{border:1px solid #d9cfbd!important;width:38px!important;height:38px!important}
+body header.top .hsearch:hover{background:#f6efe3!important}
+body header.top .menu-btn{border:1px solid #d9cfbd!important;border-radius:999px!important;background:#fff!important}
+@media(max-width:1099px){
+ body header.top .qlinks{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:24px}
+}
+/* homepage hero */
+.hp3-hero .hp3-panel{box-shadow:0 18px 50px rgba(20,30,25,.28)!important}
+.hp3-hero h1 abbr{text-decoration:none;border-bottom:2px dotted rgba(31,59,45,.35);cursor:help}
+.hp-cities .azf{display:none!important}
+@media(max-width:640px){
+ .hp3-hero h1{font-size:1.85rem!important;line-height:1.15!important}
+ .hp3-hero .hp3-kick{font-size:.92rem!important}
+ .hp3-hero .hp3-sub{font-size:.98rem!important}
+}
