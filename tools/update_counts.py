@@ -101,6 +101,8 @@ def list_page():
 def apply(c, s):
     # Homepage city photo tiles: <!--lc:slug-->N<!--/lc--> = listing cards on /landscapers/<slug>/
     s = group_headers(s)
+    gc = len([d for d in glob.glob('guides/*/index.html')])
+    s = re.sub(r'<!--gc-->\d+<!--/gc-->', f'<!--gc-->{gc}<!--/gc-->', s)
     s = re.sub(r'<!--lc:([a-z-]+)-->\d+<!--/lc-->', lambda m: f'<!--lc:{m.group(1)}-->{city_count(m.group(1))}<!--/lc-->', s)
     s = re.sub(r'<li><b>[\d,]+</b> local businesses</li>', f'<li><b>{c["businesses"]}</b> local businesses</li>', s)
     s = re.sub(r'<li><b>[\d,]+</b> licenses checked monthly</li>', f'<li><b>{c["licenses"]}</b> licenses checked monthly</li>', s)
