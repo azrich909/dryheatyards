@@ -1,0 +1,27 @@
+name: Weekly site check
+# Report only: checks every sitemap page returns 200 and finds broken internal links.
+# Opens a GitHub issue if anything is wrong. Changes nothing on the site.
+on:
+  schedule:
+    - cron: '7 13 * * 1'   # Mondays 6:07 AM Arizona time
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check sitemap and internal links
+        id: check
+        run: python3 tools/site_check.py --root . --site https://dryheatyards.com --redirects _redirects netlify.toml
+        continue-on-error: true
+      - name: Open an issue if problems were found
+        if: steps.check.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Weekly site check found problems ($(date -u +%Y-%m-%d))" --body-file site-check-report.md
