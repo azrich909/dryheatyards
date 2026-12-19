@@ -8,7 +8,7 @@ import glob, re
 def menus(P, H):
     V = H + '#verify'
     return [
-        ('Find a Pro', ['landscapers', 'services', 'tree-service', 'pest-control', 'scorpion-control', 'pools', 'weed-control', 'search', 'top-rated', 'company', 'how-we-verify'], [
+        ('Find a Pro', ['services', 'tree-service', 'pest-control', 'scorpion-control', 'pools', 'weed-control', 'search', 'top-rated', 'company', 'how-we-verify'], [
             ('Services', [
                 ('Landscaping', 'landscapers/'),
                 ('Artificial turf', 'services/artificial-turf/'),
@@ -92,7 +92,7 @@ def header(P, H, path, search_html):
         f'<a class="logo" href="{H}" aria-label="Dry Heat Yards home"><img src="{P}assets/img/logo-header.webp?v=3" alt="DryHeatYards.com" width="420" height="180"></a>'
         '<nav class="dnav" id="dnav" aria-label="Main menu"><button type="button" class="dclose" aria-label="Close menu">&times;</button>'
         f'<form class="dzip" action="{P}search/" method="get" role="search"><label for="dzip-q">Find pros by ZIP code</label><div class="dzipr"><input id="dzip-q" name="q" type="search" inputmode="numeric" placeholder="e.g. 85383" autocomplete="postal-code"><button type="submit">Search</button></div></form>'
-        f'<ul class="dlist"><li class="dhome-li"><a class="dhome" href="{H}"{home_cur}>Home</a></li>{"".join(out)}</ul>'
+        f'<ul class="dlist"><li class="dhome-li"><a class="dhome" href="{H}"{home_cur}>Home</a></li><li class="dland{" on" if sec == "landscapers" else ""}"><a class="dlink" href="{P}landscapers/">Landscapers</a></li>{"".join(out)}</ul>'
         f'<a class="dcta dcta-m" href="{H}#verify">Verify a Pro</a>'
         '</nav>'
         f'{search_html}'
