@@ -139,7 +139,7 @@ def run():
         new = fo.replace(cols, footer_cols(P) + footer_brand(P, H, vet, fb), 1)
         new = re.sub(r'<p class="aimade".*?</p>', '', new, flags=re.S)
         s = s.replace(fo, new, 1)
-        s = s.replace('style.css?v=r1216F', 'style.css?v=r1218N').replace('style.css?v=r1215F', 'style.css?v=r1218N').replace('site.js?v=b199', 'site.js?v=b200')
+        s = s.replace('style.css?v=r1216F', 'style.css?v=r1218N').replace('style.css?v=r1215F', 'style.css?v=r1218N').replace('site.js?v=b199', 'site.js?v=b201')
         open(f, 'w', encoding='utf-8').write(s)
         n += 1
     print('updated', n, 'of', len(files))

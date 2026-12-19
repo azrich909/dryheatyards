@@ -207,3 +207,7 @@ for g in GUIDES:
     open(f, 'w', encoding='utf-8').write(t)
 
 print('Spanish pages:', len(GUIDES), 'guides,', len(CITIES), 'cities, plus /es/guias/')
+
+# Spanish menu (Dec 18, 2026)
+import subprocess, sys
+subprocess.run([sys.executable, "tools/apply_es_nav1218.py"], check=True)
